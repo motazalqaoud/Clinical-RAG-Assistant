@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)
 
-A **Retrieval-Augmented Generation (RAG) system** for querying clinical documents — guidelines, research papers, drug inserts — with grounded, cited, zero-hallucination answers, running **100% locally**.
+A **Retrieval-Augmented Generation (RAG) system** for querying clinical documents — guidelines, research papers, drug inserts — with grounded, cited answers that decline when the documents don't support one, running **100% locally**.
 
 ## What is this about?
 
@@ -13,7 +13,7 @@ Clinical text is unforgiving of small errors: a dropped "mg", a torn-off "BID", 
 Key capabilities:
 
 - **Medical-aware chunking** — never splits a drug dosage (`500mg`), a lab value (`HbA1c < 7.0%`), or a dosing-frequency abbreviation (`QD`, `BID`, `TID`, `QID`, `PRN`, `QHS`) across a chunk boundary
-- **Zero-hallucination generation** — answers only from retrieved context; explicitly says "insufficient information" instead of guessing, and never even calls the generator when retrieval confidence is too low
+- **Grounded generation** — answers only from retrieved context; explicitly says "insufficient information" instead of guessing, and never even calls the generator when retrieval confidence is too low. This reduces unsupported answers rather than ruling them out, which is why the evaluation harness checks groundedness
 - **100% local pipeline** — `sentence-transformers/all-MiniLM-L6-v2` for embeddings, FAISS for retrieval, `Qwen2.5-1.5B-Instruct` for generation — no cloud APIs, no OpenAI key, no patient data ever leaves the machine it runs on
 - **Mandatory safety disclaimer** — every response, grounded or not, ends with a consult-a-licensed-professional notice
 - **Lightweight evaluation harness** (`scripts/evaluate.py`) — scripted retrieval/groundedness checks against the sample documents, not just unit tests

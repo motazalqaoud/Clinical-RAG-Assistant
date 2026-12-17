@@ -1,7 +1,7 @@
 [project]
 name = "clinical-rag-assistant"
 version = "0.1.0"
-description = "RAG system for querying clinical documents with grounded, cited, zero-hallucination answers."
+description = "RAG system for querying clinical documents with grounded, cited answers."
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.11"
