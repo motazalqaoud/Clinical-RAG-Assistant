@@ -300,16 +300,11 @@ for that one-time setup step, the manual alternative, and the
 Space-specific `README.md` front matter (kept separate from this file
 so the two don't collide).
 
-## About the Author
+## Citation
 
-**Motaz Alqaoud,**
-PhD in Biomedical Engineering with a focus on medical image analysis and deep learning.
-Senior AI/ML Engineer specializing in medical imaging, RAG systems, and clinical AI.
-
-- GitHub: [@motazalqaoud](https://github.com/motazalqaoud)
-- LinkedIn: [linkedin.com/in/motazalqaoud](https://linkedin.com/in/motazalqaoud)
+If you use this software, please cite it; GitHub's "Cite this repository" button reads
+[`CITATION.cff`](CITATION.cff).
 
 ## License
 
-MIT License — use freely, attribution appreciated. Open an issue for
-questions and collaboration.
+MIT
