@@ -13,7 +13,7 @@ license: mit
 # Clinical RAG Assistant
 
 A local, grounded RAG system for querying clinical documents — cited
-answers, zero hallucination, always with a consult-a-professional
+answers that decline when unsupported, always with a consult-a-professional
 disclaimer. See the full project README and source at
 https://github.com/motazalqaoud/Clinical-RAG-Assistant.
 
